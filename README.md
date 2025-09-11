@@ -105,11 +105,7 @@ batch_size = 32
 learning_rate = 0.0005
 Add Regularization
 python
-# Add weight decay to optimizer
-optimizer = torch.optim.Adam(model.parameters(), lr=1e-3, weight_decay=1e-5)
 
-# Add learning rate scheduler
-scheduler = torch.optim.lr_scheduler.ReduceLROnPlateau(optimizer, patience=5, factor=0.5)
 🎯 Features
 ✅ Data loading and preprocessing pipeline
 
